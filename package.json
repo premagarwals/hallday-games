@@ -1,0 +1,14 @@
+{
+  "name": "hallday",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev:bomb": "cd server && GAME_TYPE=bomb_defuse PORT=3001 node index.js",
+    "dev:car": "cd server && GAME_TYPE=one_car PORT=3002 node index.js",
+    "dev:snake": "cd server && GAME_TYPE=snake PORT=3003 node index.js",
+    "dev:chaos": "cd server && GAME_TYPE=direction_chaos PORT=3004 node index.js",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  }
+}
